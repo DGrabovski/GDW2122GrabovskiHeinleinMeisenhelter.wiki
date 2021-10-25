@@ -9,3 +9,5 @@ Die deutsche Esskultur hat sich in Folge der Industrialisierung der Lebensmittel
 
 
 # Domänenmodell
+
+![Domänenmodell](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/Dom%C3%A4nenmodell%20V2.jpg)
