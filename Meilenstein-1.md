@@ -10,4 +10,4 @@ Zu Entwickeln ist eine Anwendung in Node.js. Die Anwendung bekommt als Input ein
 
 # Domänenmodell
 
-![Domänenmodell](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/Dom%C3%A4nenmodell%20V3.jpg)
+![Domänenmodell](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/Dom%C3%A4nenmodell%20V4.jpg)
