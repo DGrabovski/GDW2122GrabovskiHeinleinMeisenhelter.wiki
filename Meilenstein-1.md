@@ -17,8 +17,11 @@ Melanie scannt eine Packung Nudel und sieht das diese als grün angezeigt wird. 
 
 ### Anwendungslogik
 Die Nutzer der Anwendung können ein Profil erstellen, in dem sie ihre Vorlieben, Abneigungen und Allergien angeben können. Außerdem können Sie Gruppen beitreten, wenn sie nicht nur für sich selbst einkaufen und kochen wollen, sondern z.B. in einer WG leben, in der sich die Leute mit dem Einkaufen und Kochen abwechseln.
+
 Die Nutzer können den UPC/EAN Code eingeben und erhalten Angaben zu den Eigenschaften (z.B. die Nährwerte, Allergene, …) vom Produkt. Die Anwendung gleicht diese Eigenschaften mit den Vorlieben, Abneigungen und Allergien mit dem eigenen Profil bzw. mit denen der Gruppe, für die sie einkaufen wollen, ab und markiert diese entsprechend.
+
 Auf Grundlage des „eingescannten“ Produktes kann man dann ein Rezept raussuchen lassen, das den Vorlieben, etc. entspricht. Die Nutzer können aber auch zufällige Rezepte raussuchen, die den Ansprüchen der Gruppe entspricht, indem bestimmte Zutaten schon bei der Suche ausgeschlossen werden.
+
 Die Zutaten der Rezepte könnten nun auch als Einkaufsliste exportiert werden oder an andere Apps, die diese Funktionalität übernehmen, weitergeleitet werden.
 
 
