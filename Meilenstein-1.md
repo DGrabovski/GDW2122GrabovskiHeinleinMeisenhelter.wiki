@@ -24,7 +24,7 @@ Auf Grundlage des „eingescannten“ Produktes kann man dann ein Rezept raussuc
 
 Die Zutaten der Rezepte könnten nun auch als Einkaufsliste exportiert werden oder an andere Apps, die diese Funktionalität übernehmen, weitergeleitet werden.
 
-
+![](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/ef2b6930a3ebd16bd9f63706e164022de9e63ddc/documentation/images/Anwendungslogik.png)
 
 # Domänenmodell
 
