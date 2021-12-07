@@ -29,3 +29,13 @@ Die Zutaten der Rezepte könnten nun auch als Einkaufsliste exportiert werden od
 # Domänenmodell
 
 ![Domänenmodell](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/Dom%C3%A4nenmodell%20V4.jpg)
+
+# Externer Webservice
+
+Zur Umsetzung des Projektes haben wir einen, oder mehrere Webservices gesucht, welche in der Lage sind, die Ansprüche aus der Anwendungslogik zu erfüllen. 
+
+Genauer gesagt muss der Webservice Produkte nach EAN-Code identifizieren und informationen zu diesen zurückgeben können. Zu diesen Informationen müssen zwingendermaßen auch die in dem Produkt enthaltenen Stoffe gehören und im optimalen Fall auch bereits ob dieses Produkt bzw. die darin enthaltenen Stoffe für Allergiker gefährlich werden könnten. Außerdem benötigen wir einen Webservice, welcher und er Lage ist Rezepte, die bestimmte Produkte enthalten, rauszusuchen. Wie auch schon bei den Produkten ist es wichtig, ob Stoffe bzw. Produkte in dem Rezept enthalten sind, auf welche Allergiker reagieren könnten.
+
+Bei der Suche haben wir mehrere APIs gefunden, wie z.B. Food Nutrition Information (https://rapidapi.com/hefesto-technologies-hefesto-technologies-default/api/food-nutrition-information/) oder auch Barcode Monster (https://rapidapi.com/jonata/api/barcode-monster/), welche in der Lage sind die Namen, Inhaltsstoffe, o.ä. zurückzugeben, sind dann jedoch auf die Spoonacular API gestoßen (https://spoonacular.com/food-api). Diese API ist in der Lage die von uns geforderten Informationen über Produkte auf Grundlage des EAN-Codes herauszusuchen und auch Rezepte zurückzugeben, in denen das Produkt enthalten ist. Da diese API alle unsere Ansprüche erfüllt, haben wir uns dazu entschieden diese API in unserem Projekt zu nutzen. 
+
+Um sicherzugehen, dass wir die API wirklich nutzen können und eine reibungslose Verbindung möglich ist, haben wir einen POC durchgeführt. Das Ziel war eine Verbindung herzustellen und die Informationen zu einem bestimmten Produkt abzurufen. Der Code zum POC ist in der [app.js](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/src/app.js) zu finden.
