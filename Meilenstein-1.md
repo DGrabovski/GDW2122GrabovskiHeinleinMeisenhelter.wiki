@@ -1,9 +1,9 @@
 # Projektidee
 
-Ausgangsszenario<br>
+### Ausgangsszenario<br>
 Die deutsche Esskultur hat sich in Folge der Industrialisierung der Lebensmittelproduktion des letzten Jahrhunderts stark verändert. Durch die Globalisierung haben exotischere Waren Einzug in deutsche Supermärkte gefunden und sind zur Normalität geworden. Gleichzeitig ist die Auswahl der möglichen Kochrezepte, die sich aus der gesteigerten Auswahl der Zutaten ergibt, deutlich angestiegen. Auch der Trend zu bewussterer Ernährung ist in den letzten Jahren immer deutlicher geworden. Inhaltsstoffe und Zusätze bei Lebensmitteln spielen für viele Verbraucher eine immer deutlichere Rolle im Einkaufsverhalten bei der Auswahl der richtigen Lebensmittel. Allergien gegen bestimmte Lebensmittel oder Zusätze sind heutzutage ebenfalls keine Seltenheit mehr und stellen die betroffenen Angesichts der häufigen Vermischung von verschiedensten Bestandteilen in Lebensmitteln vor große Herausforderungen.
 
-Erste Projektidee<br>
+### Erste Projektidee<br>
 Zu Entwickeln ist eine Anwendung in Node.js. Die Anwendung bekommt als Input einen Barcode ( hier in EAN/UPC Dezimaldarstellung ), sowie Individuell angepasste Profile mit Vorlieben und Unverträglichkeiten von zum Beispiel im selben Haushalt lebenden Personen und sucht Anhand dieser Filteroptionen, die Inhaltstoffe oder bestimmte Lebensmittel ausschließen, passende Rezeptvorschläge. Einzelne Profile können zu festen Gruppen von mehreren Personen zusammengefasst werden, die in der Filteroption dauerhaft berücksichtigt werden. Die Liste von Inhaltstoffen, sowie die Rezeptauswahl, wird über eine REST-Schnittstelle in die Anwendung eingebunden.<br>
 
 ### Anwendungsfall Szenario<br>
@@ -15,7 +15,12 @@ Gelb ist von einem oder mehreren Mitbewohnern als Abneigung angegeben, aber von 
 Rot bedeutet, das ein oder mehrere Mitbewohner allergisch auf dieses Lebensmittel reagieren.<br>
 Melanie scannt eine Packung Nudel und sieht das diese als grün angezeigt wird. Einer oder mehrere ihrer Mitbewohner haben Nudeln als Vorliebe angegeben. Sie kann nun auf Rezepte für Nudeln suchen klicken und bekommt im Anschluss eine Liste mit Nudelrezepten angezeigt. Die App filtert vor dem Anzeigen alle Rezepte bei den Unverträglichkeiten oder Allergien bestehen. Ihr Mitbewohner Peter hat eine Allergie gegen Basilikum angegeben. Die App zeigt Melanie nun nur Rezepte ohne Basilikum. Melanie klickt nun ein Rezept an, das ihr gefällt und bekommt eine Zutatenliste angezeigt. Sie kann das Rezept nun speichern und diese Zutatenliste wird zu ihrer virtuellen Einkaufsliste hinzugefügt. Nachdem sie damit fertig ist, scannt sie eine Packung Milchreis. Leider ist einer ihrer Mitbewohner Lactose intolerant, daher wird ihr diesmal das Lebensmittel mit Rot angezeigt und sie muss sich nach etwas anderem umschauen. So kann Melina mit dem Scannen fortfahren, bis sie alles für den wöchentlichen Einkauf zusammen hat. Am Ende bekommt Melanie eine Einkaufliste für alle Zutaten, die sie über die Rezeptsuche gespeichert hat, angezeigt und kann diese Einkaufen. In der Wohngemeinschaft zurück kann diese nun die einzelnen gespeicherten Rezepte abrufen und so nach diesen täglich kochen.
 
-### Anwendungslogik
+# Domänenmodell
+
+![Domänenmodell](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/Dom%C3%A4nenmodell%20V4.jpg)
+
+# Anwendungslogik
+
 Die Nutzer der Anwendung können ein Profil erstellen, in dem sie ihre Vorlieben, Abneigungen und Allergien angeben können. Außerdem können Sie Gruppen beitreten, wenn sie nicht nur für sich selbst einkaufen und kochen wollen, sondern z.B. in einer WG leben, in der sich die Leute mit dem Einkaufen und Kochen abwechseln.
 
 Die Nutzer können den UPC/EAN Code eingeben und erhalten Angaben zu den Eigenschaften (z.B. die Nährwerte, Allergene, …) vom Produkt. Die Anwendung gleicht diese Eigenschaften mit den Vorlieben, Abneigungen und Allergien mit dem eigenen Profil bzw. mit denen der Gruppe, für die sie einkaufen wollen, ab und markiert diese entsprechend.
@@ -25,10 +30,6 @@ Auf Grundlage des „eingescannten“ Produktes kann man dann ein Rezept raussuc
 Die Zutaten der Rezepte könnten nun auch als Einkaufsliste exportiert werden oder an andere Apps, die diese Funktionalität übernehmen, weitergeleitet werden.
 
 ![](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/ef2b6930a3ebd16bd9f63706e164022de9e63ddc/documentation/images/Anwendungslogik.png)
-
-# Domänenmodell
-
-![Domänenmodell](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/Dom%C3%A4nenmodell%20V4.jpg)
 
 # Externer Webservice
 
