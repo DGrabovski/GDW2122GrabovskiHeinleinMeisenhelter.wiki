@@ -46,3 +46,5 @@ Um sicherzugehen, dass wir die API wirklich nutzen können und eine reibungslose
 Im Grunde genommen haben wir immer zu dritt bei geteiltem Bildschirm die Aufgabenteile besprochen und oft auch ausgearbeitet. In einigen wenigen Fällen wurde angefangen ein Fragment zu erstellen, das dann von den einzelnen Teammitgliedern in Einzelarbeit zu Ende gebracht wurde.
 
 Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
+
+# Schnittstellenbeschreibung
