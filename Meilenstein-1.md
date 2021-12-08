@@ -95,5 +95,52 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
       <td>201 - Der Benutzer wurde erfolgreich angelegt.<br>
           409 - Der Benutzer existiert bereits.</td>
    </tr>
+   <tr>
+     <td>/user/{userID}</td>
+     <td>PATCH</td>
+     <td>Update einen Benutzer.</td>
+     <td>{<br>
+          "name":"string",<br>
+          "surname":"string",<br>
+          "email":"string",<br>
+          "password":"string"<br>
+         }</td>
+     <td>{<br>
+          "message":"string",<br>
+          "code":"number"<br>
+         }</td>
+     <td>401 - Der Benutzer hat keine Berechtigung den Benutzer zu verändern.<br>
+         403 - Der eingeloggte Benutzer hat keine Berechtigung den Benutzer zu verändern.<br></td>
+   </tr>
+   <tr>
+     <td>/user/{userID}</td>
+     <td>GET</td>
+     <td>Gibt den Benutzer zurück.</td>
+     <td>{<br>
+          "userID":"number"<br>
+         }</td>
+     <td>{<br>
+          "name":"string",<br>
+          "surname":"string",<br>
+          "email":"string",<br>
+          "code":"number"<br>
+         }</td>
+     <td>401 - Der Benutzer hat keine Berechtigung auf die Benutzerdaten zuzugreifen.<br>
+         403 - Der eingeloggte Benutzer hat keine Berechtigung die Daten dieses Benutzers einzusehen.<br></td>
+   </tr>
+   <tr>
+     <td>/user/{userID}</td>
+     <td>DELETE</td>
+     <td>Löscht einen Benutzer.</td>
+     <td>{<br>
+          "userID":"number",<br>
+          "password":"string"<br>
+         }</td>
+     <td>{<br>
+          "message":"string",<br>
+          "code":"number"<br>
+         }</td>
+     <td>401 - Der Benutzer hat keine Berechtigung den Benutzer zu löschen.<br>
+         403 - Der eingeloggte Benutzer hat keine Berechtigung dazu, diesen Benutzer zu löschen.</td>
+    </tr>
 </table>
-
