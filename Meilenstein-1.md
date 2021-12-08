@@ -51,15 +51,15 @@ Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
 [REST-Schnittstellen](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/REST-Tabelle.pdf)
 ## Allgemeine Statuscodes
 
-Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spezifiziert)		
-200 -> Bei erfolgreichem Request		
-400 -> Falsche Syntax im Request		
-404 -> Ressource konnte nicht gefunden werden		
-408 -> Timeout beim Request		
-429 -> Der Client hat zu viele Request in einer bestimmten Zeit gesendet		
-500 -> Interner Server Error		
-501 -> Methode nicht implementiert		
-503 -> Server gerade nicht erreichbar		
+Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spezifiziert)<br>	
+200 -> Bei erfolgreichem Request<br>
+400 -> Falsche Syntax im Request<br>	
+404 -> Ressource konnte nicht gefunden werden<br>
+408 -> Timeout beim Request<br>
+429 -> Der Client hat zu viele Request in einer bestimmten Zeit gesendet<br>	
+500 -> Interner Server Error<br>
+501 -> Methode nicht implementiert<br>	
+503 -> Server gerade nicht erreichbar<br>
 
 
 ## Ressource User
