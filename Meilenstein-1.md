@@ -47,20 +47,23 @@ Im Grunde genommen haben wir immer zu dritt bei geteiltem Bildschirm die Aufgabe
 
 Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
 
-# Konzeption der REST-Schnittstellen
-## Allgemeine Statuscodes
-Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spezifiziert)		
-⁃                     200 -> Bei erfolgreichem Request		
-⁃                     400 -> Falsche Syntax im Request		
-⁃                     404 -> Ressource konnte nicht gefunden werden		
-⁃                     408 -> Timeout beim Request		
-⁃                     429 -> Der Client hat zu viele Request in einer bestimmten Zeit gesendet		
-⁃                     500 -> Interner Server Error		
-⁃                     501 -> Methode nicht implementiert		
-⁃                     503 -> Server gerade nicht erreichbar		
-
-
+# Konzeption der REST-Schnittstelle
 [REST-Schnittstellen](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/REST-Tabelle.pdf)
+## Allgemeine Statuscodes
+
+Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spezifiziert)		
+200 -> Bei erfolgreichem Request		
+400 -> Falsche Syntax im Request		
+404 -> Ressource konnte nicht gefunden werden		
+408 -> Timeout beim Request		
+429 -> Der Client hat zu viele Request in einer bestimmten Zeit gesendet		
+500 -> Interner Server Error		
+501 -> Methode nicht implementiert		
+503 -> Server gerade nicht erreichbar		
+
+
+## Ressource User
+
 <table>
    <tr>
       <th>Ressourcenname</th>
