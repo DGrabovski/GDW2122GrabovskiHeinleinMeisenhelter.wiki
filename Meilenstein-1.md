@@ -50,13 +50,13 @@ Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
 # Konzeption der REST-Schnittstellen
 
 [REST-Schnittstellen](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/REST-Tabelle.pdf)
-<table style="width:100%" >
+<table>
    <tr>
       <th>Ressourcenname</th>
       <th>Verb</th>
       <th>Info</th>
-      <th>Content-Type Request</th>
-      <th>Content-Type Response</th>
+      <th style="width:100%">Content-Type Request</th>
+      <th style="width:100%">Content-Type Response</th>
       <th>Statuscode</th>
    </tr>
    <tr>
