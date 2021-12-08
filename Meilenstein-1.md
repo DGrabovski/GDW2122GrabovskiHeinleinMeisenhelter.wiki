@@ -47,4 +47,6 @@ Im Grunde genommen haben wir immer zu dritt bei geteiltem Bildschirm die Aufgabe
 
 Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
 
-# Schnittstellenbeschreibung
+# Konzeption der REST-Schnittstellen
+
+(https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/REST-Tabelle.pdf)
