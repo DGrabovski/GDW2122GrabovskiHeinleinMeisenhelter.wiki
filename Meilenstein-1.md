@@ -49,6 +49,10 @@ Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
 
 # Konzeption der REST-Schnittstelle
 [REST-Schnittstellen](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/REST-Tabelle.pdf)
+
+Primary ressources sind: user, group, authentification und product/recipe information.
+Sub ressources sind: allergies, preferences und dislikes.
+
 ## Allgemeine Statuscodes
 
 Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spezifiziert)<br>	
