@@ -63,17 +63,17 @@ Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
       <td>/user</td>
       <td>POST</td>
       <td>Erstellt einen Benutzer.</td>
-      <td>{
-           "name": { "type": "string" },
-           "surname": { "type": "string" },
-           "email": { "type": "string" },
-           "password": { "type": "string" }
+      <td>{<br>
+           "name": { "type": "string" },<br>
+           "surname": { "type": "string" },<br>
+           "email": { "type": "string" },<br>
+           "password": { "type": "string" }<br>
           }</td>
-      <td>{
-           "message": { "type": "string" },
-           "code" :{ "type": "number" }
+      <td>{<br>
+           "message": { "type": "string" },<br>
+           "code" :{ "type": "number" }<br>
           }</td>
-      <td>201 - Der Benutzer wurde erfolgreich angelegt.
+      <td>201 - Der Benutzer wurde erfolgreich angelegt.<br>
           409 - Der Benutzer existiert bereits.</td>
    </tr>
 </table>
