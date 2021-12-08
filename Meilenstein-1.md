@@ -55,8 +55,8 @@ Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
       <th>Ressourcenname</th>
       <th>Verb</th>
       <th>Info</th>
-      <th style="width:200px">Content-Type Request</th>
-      <th style="width:200px">Content-Type Response</th>
+      <th style="width:400px">Content-Type Request</th>
+      <th style="width:400px">Content-Type Response</th>
       <th>Statuscode</th>
    </tr>
    <tr>
