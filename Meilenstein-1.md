@@ -39,3 +39,9 @@ Genauer gesagt muss der Webservice Produkte nach EAN-Code identifizieren und inf
 Bei der Suche haben wir mehrere APIs gefunden, wie z.B. Food Nutrition Information (https://rapidapi.com/hefesto-technologies-hefesto-technologies-default/api/food-nutrition-information/) oder auch Barcode Monster (https://rapidapi.com/jonata/api/barcode-monster/), welche in der Lage sind die Namen, Inhaltsstoffe, o.ä. zu Produkten zurückzugeben. Wir sind dann auf die Spoonacular API gestoßen (https://spoonacular.com/food-api). Diese API ist in der Lage die von uns geforderten Informationen über Produkte auf Grundlage des EAN-Codes herauszusuchen und auch Rezepte zurückzugeben, in welchen ein gewünschtes Produkt enthalten ist. Da diese API alle unsere Ansprüche erfüllt, haben wir uns dazu entschieden diese API in unserem Projekt zu nutzen. 
 
 Um sicherzugehen, dass wir die API wirklich nutzen können und eine reibungslose Verbindung möglich ist, haben wir einen POC durchgeführt. Das Ziel war eine Verbindung herzustellen und die Informationen zu einem bestimmten Produkt abzurufen. Der Code zum POC ist in der [app.js](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/src/app.js) zu finden.
+
+# Arbeitsmatrix
+
+Im Grunde genommen haben wir immer zu dritt bei geteiltem Bildschirm die Aufgabenteile besprochen und oft auch ausgearbeitet. In einigen wenigen Fällen wurde angefangen ein Fragment zu erstellen, das dann von den einzelnen Teammitgliedern in Einzelarbeit zu Ende gebracht wurde.
+
+Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
