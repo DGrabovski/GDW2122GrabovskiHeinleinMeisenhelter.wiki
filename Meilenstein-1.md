@@ -51,9 +51,30 @@ Die allgemeine Aufgabenlast liegt bei rund 33% für jedes Teammitglied.
 
 [REST-Schnittstellen](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/documentation/images/REST-Tabelle.pdf)
 <table>
-<tr>
-    <th>Ressourcenname</th>
-    <th>Verb</th>
-</tr>
+   <tr>
+      <th>Ressourcenname</th>
+      <th>Verb</th>
+      <th>Info</th>
+      <th>Content-Type Request</th>
+      <th>Content-Type Response</th>
+      <th>Statuscode</th>
+   </tr>
+   <tr>
+      <td>/user</td>
+      <td>POST</td>
+      <td>Erstellt einen Benutzer.</td>
+      <td>{
+           "name": { "type": "string" },
+           "surname": { "type": "string" },
+           "email": { "type": "string" },
+           "password": { "type": "string" }
+          }</td>
+      <td>{
+           "message": { "type": "string" },
+           "code" :{ "type": "number" }
+          }</td>
+      <td>201 - Der Benutzer wurde erfolgreich angelegt.
+          409 - Der Benutzer existiert bereits.</td>
+   </tr>
 </table>
 
