@@ -143,4 +143,491 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
      <td>401 - Der Benutzer hat keine Berechtigung den Benutzer zu löschen.<br>
          403 - Der eingeloggte Benutzer hat keine Berechtigung dazu, diesen Benutzer zu löschen.</td>
     </tr>
+	<tr>
+		<td>/user/groups/{groupID}</td>
+		<td>POST</td>
+		<td>Tritt einer Gruppe bei.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "groupID":"number",<br>
+			 "groupPW":"string"<br>
+			}</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Gruppe zu erstellen.<br>
+			403 - Der eingeloggte Benutzer braucht eine Einladung um der Gruppe beitreten zu können.</td>
+	</tr>		
+</table>
+
+## Subressource user/{userID}/allergies
+
+<table>
+	<tr>
+		<th>Ressourcenname</th>
+		<th>Verb</th>
+		<th>Info</th>
+		<th>Content-Type Request</th>
+		<th>Content-Type Response</th>
+		<th>Statuscode</th>
+	</tr>
+	<tr>
+		<td>/user/{userID}/allergies</td>
+		<td>POST</td>
+		<td>Erstellt eine Liste an Allergien des Benutzers.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "allergies":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>201 - Die Liste wurde erfolgreich angelegt.<br>
+			401 - Der Benutzer muss eingeloggt sein um eine Liste erstellen zu können.<br>
+			403 - Der Benutzer muss als "richtiger" Benutzer eingeloggt sein, um die Liste für den entsprechenden Benutzer zu erstellen.<br>
+			409 - Die Liste wurde bereits angelegt.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/allergies</td>
+		<td>PATCH</td>
+		<td>Updatet diese Liste.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "allergies":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste zu verändern.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste zu verändern.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/allergies</td>
+		<td>DELETE</td>
+		<td>Löscht die Liste der Allergien.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste zu verändern.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste zu löschen.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/allergies</td>
+		<td>GET</td>
+		<td>Gibt die Liste der Allergien zurück.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "allergies":"[string]",<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste einsehen zu können.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste einzusehen.
+		</td>
+	</tr>
+</table>
+
+## Subressource /user/{userID}/preferences
+
+<table>
+	<tr>
+		<th>Ressourcenname</th>
+		<th>Verb</th>
+		<th>Info</th>
+		<th>Content-Type Request</th>
+		<th>Content-Type Response</th>
+		<th>Statuscode</th>
+	</tr>
+	<tr>
+		<td>/user/{userID}/preferences</td>
+		<td>POST</td>
+		<td>Erstellt eine Liste an Vorlieben des Benutzers.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "preferences":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>201 - Die Liste wurde erfolgreich angelegt.<br>
+			401 - Der Benutzer muss eingeloggt sein um eine Liste erstellen zu können.<br>
+			403 - Der Benutzer muss als "richtiger" Benutzer eingeloggt sein, um die Liste für den entsprechenden Benutzer zu erstellen.<br>
+			409 - Die Liste wurde bereits angelegt.<br>
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/preferences</td>
+		<td>PATCH</td>
+		<td>Updatet diese Liste.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "preferences":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste zu verändern.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste zu verändern.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/preferences</td>
+		<td>DELETE</td>
+		<td>Löscht die Liste der Vorlieben.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste zu verändern.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste zu verändern.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/preferences</td>
+		<td>GET</td>
+		<td>Gibt die Liste der Vorlieben zurück.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "perferences":"[string]",<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			 }
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste einsehen zu können.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste einzusehen.
+		</td>
+	</tr>
+</table>
+
+## Subressource user/{userID}/dislikes
+
+<table>
+	<tr>
+		<th>Ressourcenname</th>
+		<th>Verb</th>
+		<th>Info</th>
+		<th>Content-Type Request</th>
+		<th>Content-Type Response</th>
+		<th>Statuscode</th>
+	</tr>
+	<tr>
+		<td>/user/{userID}/dislikes</td>
+		<td>POST</td>
+		<td>Erstellt eine Liste an Abneigungen des Benutzers.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "dislikes":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>201 - Die Liste wurde erfolgreich angelegt.<br>
+			401 - Der Benutzer muss eingeloggt sein um eine Liste erstellen zu können.<br>
+			403 - Der Benutzer muss als "richtiger" Benutzer eingeloggt sein, um die Liste für den entsprechenden Benutzer zu erstellen.<br>
+			409 - Die Liste wurde bereits angelegt.<br>
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/dislikes</td>
+		<td>PATCH</td>
+		<td>Updatet diese Liste.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "dislikes":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste zu verändern.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste zu verändern.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/dislikes</td>
+		<td>DELETE</td>
+		<td>Löscht die Liste der Abneigungen.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste zu löschen.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste zu löschen.
+		</td>
+	</tr>
+	<tr>
+		<td>/user/{userID}/dislikes</td>
+		<td>GET</td>
+		<td>Gibt die Liste der Abneigungen zurück.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "dislikes":"[string]",<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			 }
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Liste einsehen zu können.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Liste einzusehen.
+		</td>
+	</tr>
+</table>
+
+## Ressource /group
+
+<table>
+	<tr>
+		<th>Ressourcenname</th>
+		<th>Verb</th>
+		<th>Info</th>
+		<th>Content-Type Request</th>
+		<th>Content-Type Response</th>
+		<th>Statuscode</th>
+	</tr>
+	<tr>
+		<td>/group</td>
+		<td>POST</td>
+		<td>Erstellt eine Gruppe.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "groupName":"string"<br>
+			}
+		</td>
+		<td>{<br>
+			 "groupID":"number"<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>201 - Die Gruppe wurde erfolgreich angelegt.<br>
+			401 - Der Benutzer muss eingeloggt sein um eine Gruppe zu erstellen
+		</td>
+	</tr>
+	<tr>
+		<td>/group/{userID}</td>
+		<td>GET</td>
+		<td>Gibt die Liste aller Gruppenmitglieder zurück.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "groupName":"string"<br>
+			}
+		</td>
+		<td>{<br>
+			 "groupmembers":"[string]",<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um die Mitglieder einer Gruppe einzusehen.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung, die Mitglieder dieser Gruppe einzusehen.
+		</td>
+	</tr>
+	<tr>
+		<td>/group/{groupID}</td>
+		<td>DELETE</td>
+		<td>Löscht eine Gruppe.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "groupName":"string"<br>
+			 "groupID":"string"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um eine Gruppe zu löschen.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung diese Gruppe zu löschen.
+		</td>
+	</tr>
+	<tr>
+		<td>/group/{groupID}/{userID}</td>
+		<td>POST</td>
+		<td>Lädt Benutzer zu Gruppe ein.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "groupID":"number",<br>
+			 "invUserID":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um Teilnehmer zu einer Gruppe einzuladen.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung Mitglieder zu dieser Gruppe einzuladen.
+		</td>
+	</tr>
+		<tr>
+		<td>/group/{groupID}/{userID}</td>
+		<td>DELETE</td>
+		<td>Löscht einen Benutzer aus einer Gruppe.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "groupID":"number",<br>
+			 "DelUserID":"[string]"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um Mitglieder einer Gruppe zu löschen.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung Mitglieder dieser Gruppe zu löschen.
+		</td>
+	</tr>
+</table>
+
+## Ressource authentification
+
+<table>
+	<tr>
+		<th>Ressourcenname</th>
+		<th>Verb</th>
+		<th>Info</th>
+		<th>Content-Type Request</th>
+		<th>Content-Type Response</th>
+		<th>Statuscode</th>
+	</tr>
+	</tr>
+		<tr>
+		<td>/login</td>
+		<td>POST</td>
+		<td>Loggt den Benutzer ein.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			 "password":"string"<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>
+		</td>
+	</tr>
+	</tr>
+		<tr>
+		<td>/logout/{userID}</td>
+		<td>POST</td>
+		<td>Loggt den Benutzer aus.</td>
+		<td>{<br>
+			 "userID":"number",<br>
+			}
+		</td>
+		<td>{<br>
+			 "message":"string",<br>
+			 "code":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um sich ausloggen zu können.<br>
+			403 - Der Benutzer muss als der "richtige" Benutzer eingeloggt sein um den entsprechenden Benutzer ausloggen zu können.
+		</td>
+	</tr>
+</table>
+
+## Ressource product/recipe
+
+<table>
+	<tr>
+		<th>Ressourcenname</th>
+		<th>Verb</th>
+		<th>Info</th>
+		<th>Content-Type Request</th>
+		<th>Content-Type Response</th>
+		<th>Statuscode</th>
+	</tr>
+	</tr>
+		<tr>
+		<td>/product/{eanCode}<br>
+			/product?eanCode={eanCode}&groupID={groupID}
+		</td>
+		<td>GET</td>
+		<td>Liefert die verarbeiteten Produktdaten zu einem Bestimmten Produkt zurück, und gleicht diese optional auch mit den Präferenzen einer bestimmten Gruppe ab.</td>
+		<td>{<br>
+			 "eanCode":"number"},<br>
+			 "groupID":"string"}<br>
+			}
+		</td>
+		<td>{<br>
+			 "name":"string",<br>
+			 "preferenceStatus":"number"<br>
+			}
+		</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um die Daten zu einem Produkt zu erfragen.<br>
+			502 - Der Server hat eine ungültige Antwort von der genutzten Schnittstelle erhalten<br>
+			504 - Vom Server genutzte Schnittstelle steht nicht zur Verfügung
+		</td>
+	</tr>
+	</tr>
+		<tr>
+		<td>/recipe/{eanCode}<br>
+			/recipe?eanCode={eanCode}&groupID={groupID}&page={pageNumber}&random={boolean}
+		</td>
+		<td>GET</td>
+		<td>Gibt die verarbeitete Liste aller Rezepte zurück, welche das Produkt enthalten, und gleicht diese optional auch mit den Präferenzen einer Gruppe ab.</td>
+		<td>{<br>
+			 "eanCode":"number",<br>
+			 "groupID":"string",<br>
+			 "pageNumber":"number",<br>
+			 "random":"boolean"<br>
+			}
+		</td>
+		<td>// Kombinierte Liste von Rezepten.Siehe response von https://spoonacular.com/food-api/docs#Get-Recipe-Information angereichert mit dem "preferenceStatus" der Gruppe
+		</td>
+		<td>401 - Der Benutzer muss eingloggt sein um Rezepte zu erfragen.<br>
+			502 - Der Server hat eine ungültige Antwort von der genutzten Schnittstelle erhalten<br>
+			504 - Vom Server genutzte Schnittstelle steht nicht zur Verfügung
+		</td>
+	</tr>
 </table>
