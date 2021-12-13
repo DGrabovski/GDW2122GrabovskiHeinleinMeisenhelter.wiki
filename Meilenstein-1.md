@@ -436,7 +436,7 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
 		</td>
 	</tr>
 	<tr>
-		<td>/group/{userID}</td>
+		<td>/group/{groupID}</td>
 		<td>GET</td>
 		<td>Gibt die Liste aller Gruppenmitglieder zurück.</td>
 		<td>{<br>
