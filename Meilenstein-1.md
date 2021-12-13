@@ -629,7 +629,7 @@ Bei der Suche haben wir mehrere APIs gefunden, wie z.B. Food Nutrition Informati
 
 ## Proof-of-Concept
 
-Um sicherzugehen, dass wir die API wirklich nutzen können und eine reibungslose Verbindung möglich ist, haben wir einen POC durchgeführt. Das Ziel war eine Verbindung herzustellen und die Informationen zu einem bestimmten Produkt abzurufen. Der Code zum POC ist in der [app.js](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/src/app.js) zu finden.
+Um sicherzugehen, dass wir die API wirklich nutzen können und eine reibungslose Verbindung möglich ist, haben wir einen POC durchgeführt. Das Ziel war eine Verbindung herzustellen und die Informationen zu einem bestimmten Produkt abzurufen.
 
 ### Beschreibung
 
@@ -660,6 +660,10 @@ Der PoC ist gescheitert wenn folgende Situationen eintreten:
 ### Fallback
 
 Sollte der PoC scheitern, muss eine alternative API gesucht werden. Kann keine alternative API gefunden werden ist das Projekt damit gescheitert.
+
+### Durchführung:
+
+Der PoC konnte erfolgreich durchgeführt werden, der Code dazu ist in der [app.js](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/src/app.js) zu finden. Es sind alle Exit-Kriterien eingetroffen, bedeutet es konnte erfolgreich ein Request an unseren Webserver gesendet werden, welcher wiederum einen Request an die Spoonacular API absetzen konnte.
 
 
 # Arbeitsmatrix
