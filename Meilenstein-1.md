@@ -627,7 +627,39 @@ Genauer gesagt muss der Webservice Produkte nach EAN-Code identifizieren und inf
 
 Bei der Suche haben wir mehrere APIs gefunden, wie z.B. Food Nutrition Information (https://rapidapi.com/hefesto-technologies-hefesto-technologies-default/api/food-nutrition-information/) oder auch Barcode Monster (https://rapidapi.com/jonata/api/barcode-monster/), welche in der Lage sind die Namen, Inhaltsstoffe, o.ä. zu Produkten zurückzugeben. Wir sind dann auf die Spoonacular API gestoßen (https://spoonacular.com/food-api). Diese API ist in der Lage die von uns geforderten Informationen über Produkte auf Grundlage des EAN-Codes herauszusuchen und auch Rezepte zurückzugeben, in welchen ein gewünschtes Produkt enthalten ist. Da diese API alle unsere Ansprüche erfüllt, haben wir uns dazu entschieden diese API in unserem Projekt zu nutzen. 
 
+## Proof-of-Concept
+
 Um sicherzugehen, dass wir die API wirklich nutzen können und eine reibungslose Verbindung möglich ist, haben wir einen POC durchgeführt. Das Ziel war eine Verbindung herzustellen und die Informationen zu einem bestimmten Produkt abzurufen. Der Code zum POC ist in der [app.js](https://github.com/DGrabovski/GDW2122GrabovskiHeinleinMeisenhelter/blob/main/src/app.js) zu finden.
+
+### Beschreibung
+
+Der Proof of Concept dient dazu, sicherzustellen dass eine Verbindung zu unserem Webservice hergestellt werden kann und der Webservice seinerseits in der Lage ist die Spoonacluar API zu erreichen, Requests abzusetzen und Responses zu erhalten. Dazu sind folgende Schritte umzusetzen:
+
+1. Ein Webserver muss aufgesetzt werden
+2. Der Webserver muss einen Endpunkt zur Verfügung stellen, an welchen eine UPC/EAN Nummer gesendet werden kann.
+3. Der Webserver muss eine Verbindung zur Spoonacular API herstellen.
+4. Wird der Endpunkt aufgerufen soll der Service die UPC/EAN Nummer nutzen um damit einen Request an die Spoonacular API zu senden.
+5. Die Response der Spoonacular API soll als Response des ursprünglichen Requests zurückgegeben werden.
+
+### Exit-Kriterien
+
+Der PoC ist erfolgreich wenn folgende Kriterien realisiert worden sind:
+
+1. Der Webserver ist über einen Endpunkt erreichbar.
+2. Der Webserver hat erfolgreich einen Request an die Spoonacular API abgesetzt.
+
+### Fail-Kriterien
+
+Der PoC ist gescheitert wenn folgende Situationen eintreten:
+
+1. Es kann kein Webserver aufgesetzt werden.
+2. Der Webserver ist nicht über einen Endpunkt zu erreichen
+3. Es kann keine Verbindung zur Spoonacular API hergestellt werden
+4. Es kann kein erfolgreicher Request an die API abgesetzt werden.
+
+### Fallback
+
+Sollte der PoC scheitern, muss eine alternative API gesucht werden. Kann keine alternative API gefunden werden ist das Projekt damit gescheitert.
 
 
 # Arbeitsmatrix
