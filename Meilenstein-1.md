@@ -131,8 +131,8 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
     </tr>
 	<tr>
 		<td>/user/groups/{groupID}</td>
-		<td>POST</td>
-		<td>Tritt einer Gruppe bei.</td>
+		<td>DELETE</td>
+		<td>Tritt aus einer Gruppe aus.</td>
 		<td>{<br>
 			 "userID":"number",<br>
 			 "groupID":"number",<br>
@@ -142,8 +142,7 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
 			 "message":"string",<br>
 			 "code":"number"<br>
 			}</td>
-		<td>401 - Der Benutzer muss eingeloggt sein um eine Gruppe zu erstellen.<br>
-			403 - Der eingeloggte Benutzer braucht eine Einladung um der Gruppe beitreten zu können.</td>
+		<td>401 - Der Benutzer muss eingeloggt sein um aus einer Gruppe austreten zu können.<br></td>
 	</tr>		
 </table>
 
@@ -476,11 +475,11 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
 	<tr>
 		<td>/group/{groupID}/{userID}</td>
 		<td>POST</td>
-		<td>Lädt Benutzer zu Gruppe ein.</td>
+		<td>Fügt Benutzer zu Gruppe hinzu.</td>
 		<td>{<br>
 			 "userID":"number",<br>
 			 "groupID":"number",<br>
-			 "invUserID":"[string]"<br>
+			 "addUserID":"string"<br>
 			}
 		</td>
 		<td>{<br>
@@ -488,8 +487,8 @@ Allgemeine Statuscodes: (Standard Statuscodes außer genauer in den Tabellen spe
 			 "code":"number"<br>
 			}
 		</td>
-		<td>401 - Der Benutzer muss eingeloggt sein um Teilnehmer zu einer Gruppe einzuladen.<br>
-			403 - Der eingeloggte Benutzer hat keine Berechtigung Mitglieder zu dieser Gruppe einzuladen.
+		<td>401 - Der Benutzer muss eingeloggt sein um Teilnehmer zu einer Gruppe hinzuzufügen.<br>
+			403 - Der eingeloggte Benutzer hat keine Berechtigung Mitglieder zu dieser Gruppe hinzuzufügen.
 		</td>
 	</tr>
 		<tr>
